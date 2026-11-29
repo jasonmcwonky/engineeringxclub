@@ -72,7 +72,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   );
 }
 
-const SITE_URL = "https://engineeringxclub.engineeringx.workers.dev/";
+const SITE_URL = "https://engineeringxclub.engineeringx.workers.dev";
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({

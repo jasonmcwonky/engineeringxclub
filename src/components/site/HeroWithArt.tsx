@@ -33,7 +33,7 @@ export function HeroWithArt() {
         alt="Bolt riding a rocket while Gia and Owlette watch"
         width={640}
         height={700}
-        className="mx-auto block h-auto w-full max-w-xl px-4 pb-8 xl:hidden"
+        className="mx-auto block h-auto w-full max-w-xl px-4 pb-8 object-contain xl:hidden"
       />
     </div>
   );

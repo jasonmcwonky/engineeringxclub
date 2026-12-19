@@ -10,8 +10,8 @@ export function IntroductionWithGia() {
         <img
           src="/characters/gia-racecar.svg"
           alt="Gia fixing a green race car"
-          width={1000}
-          height={278}
+          width={2138}
+          height={736}
           className="ml-auto block h-auto w-full lg:w-[80%]"
         />
       </div>
